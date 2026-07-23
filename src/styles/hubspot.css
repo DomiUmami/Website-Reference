@@ -1,0 +1,45 @@
+.newsletter-wrapper {
+  max-width: 360px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.newsletter-input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.newsletter-input:focus {
+  border-color: black;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+
+.newsletter-button {
+  padding: 12px;
+  border-radius: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.newsletter-button:hover {
+  opacity: 0.85;
+}
+
+.success {
+  color: green;
+  font-size: 13px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}

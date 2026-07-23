@@ -1,0 +1,423 @@
+
+/* =========================
+   Global Form Layout
+========================= */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+}
+
+form {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+
+/* =========================
+   Booking Form
+========================= */
+.booking-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  width: 70%;
+  background-color: #222;
+  border-radius: 2rem;
+  animation: translateLeft 0.8s ease-out forwards;
+}
+
+.booking-success {
+  display: flex;
+  flex-direction: column;
+  background: #222;
+  border-radius: 2rem;
+  font-size: clamp(1.5rem, 1vw + 1rem, 2.5rem);
+  width: auto;
+  height: auto;
+  padding: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+}
+
+/* =========================
+   Section Headers
+========================= */
+
+.form-header-b {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 10px 0 6px;
+}
+
+.form-text-b {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 1rem 0 0.2rem 0;
+}
+
+/* =========================
+   Field Structure (KEY FIX)
+========================= */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.field label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: auto;
+}
+
+/* Label text consistency */
+.label-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input:focus {
+  border-color: #8031ff;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* =========================
+   Textarea
+========================= */
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 90px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  resize: vertical;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+textarea:focus {
+  border-color: #8031ff;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* =========================
+   Checkbox Grid (Deliverables)
+========================= */
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));  gap: 10px;
+  color: #000;
+  width: 100%;
+}
+
+.checkbox-card {
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: white;
+
+  min-height: 90px;
+  width: 100%;
+}
+
+.checkbox-card:hover {
+  border-color: #8031ff;
+  background: #f9fafb;
+}
+
+.checkbox-card input {
+  accent-color: #8031ff;
+}
+
+.checkbox-card span {
+  font-size: 1rem;
+}
+
+
+
+/* =========================
+   Date
+========================= */
+.date-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.date-field {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Base input styling (match your existing form inputs) */
+.date-input {
+  padding: 12px 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  font-size: 14px;
+  background-color: #fff;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+/* Hover state */
+.date-input:hover {
+  border-color: #999;
+}
+
+/* Focus state (important for UX) */
+.date-input:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+
+/* Make calendar icon feel cleaner (Chrome/Safari) */
+.date-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.date-input::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+.full-click-date {
+  cursor: pointer;
+}
+
+
+/* =========================
+   Budget Radio Cards
+========================= */
+
+.budget-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.budget-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: white;
+}
+
+.budget-card:hover {
+  border-color: #8031ff;
+  background: #f9fafb;
+}
+
+.budget-card input {
+  accent-color: #6366f1;
+}
+
+.submitbtn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #3a3a3a;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.submitbtn:hover {
+  background-color: #8031ff
+}
+
+/* =========================
+   Honey Pot
+========================= */
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  overflow: hidden;
+}
+
+/* =========================
+   Redirect UI
+========================= */
+
+.countdown-text {
+  margin-top: 15px;
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.redirect-btn {
+  align-self: center;
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: black;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.redirect-btn:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+   Tablet + Mobile Responsive
+========================= */
+
+@media (max-width: 1024px) {
+  .booking-form-container {
+    display: flex;
+    justify-self: center;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* =========================
+   MOBILE (base phone layout)
+========================= */
+
+@media (max-width: 768px) {
+
+  /* Container */
+  .booking-form-container {
+    width: 90%;
+    padding: 1.5rem 1rem;
+    border-radius: 1.2rem;
+  }
+
+  /* Forms become single column */
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Dates stack */
+  .date-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  /* Budget stays clean */
+  .budget-group {
+    grid-template-columns: 1fr;
+  }
+
+  /* =========================
+     🔥 FIX: Deliverables (checkbox cards)
+  ========================= */
+
+  .checkbox-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .checkbox-card {
+    padding: 10px 12px;
+    min-height: 52px;
+    gap: 8px;
+  }
+
+  .checkbox-card span {
+    font-size: 16px;
+  }
+
+  /* Inputs prevent iOS zoom + improve UX */
+  input,
+  textarea {
+    font-size: 16px;
+  }
+
+  .submitbtn {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   SMALL PHONES (iPhone SE, etc.)
+========================= */
+
+@media (max-width: 480px) {
+
+  .booking-form-container {
+    padding: 1rem;
+  }
+
+  .form-header-b {
+    font-size: 18px;
+  }
+
+  .form-text-b {
+    font-size: 13px;
+  }
+
+  /* Deliverables become single column */
+  .checkbox-grid {
+
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .checkbox-card {
+    padding: 10px;
+    min-height: auto;
+  }
+
+  .checkbox-card span {
+    font-size: 15px;
+  }
+}

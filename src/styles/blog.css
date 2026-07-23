@@ -1,0 +1,409 @@
+/* =========================
+   Blog Container
+========================= */
+
+.back {
+  align-self: start;
+  text-decoration: none;
+  font-size: 1.3rem;
+  color: #888;
+  z-index: 1001;
+}
+
+.back:hover {
+  color: #8031ff;
+}
+
+.blog-container-c {
+  position: relative;
+  align-self: start;
+  padding: 3rem;
+  max-width: 100%;
+  background-color: transparent;
+  overflow: visible;
+}
+
+/* =========================
+   Blog Grid
+========================= */
+
+.blog-card-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: translateLeft 0.8s ease-out forwards;
+}
+
+.latest-blog-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: translateLeft 0.8s ease-out forwards;
+}
+
+.blog-card-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+  width: 90%;
+}
+
+/* =========================
+   Blog Cards
+========================= */
+
+.blog-card {
+  display: block;
+  margin-top: 2rem;
+  padding: 1.4rem;
+  align-content: center;
+  height: 70px;
+  overflow: hidden;
+  background: #17141a;
+  color: #f5f5f5;
+  text-decoration: none;
+  border-radius: 14px;
+  border: 1px solid #222;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.latest-blog-card {
+  display: block;
+  padding: 1.4rem;
+  align-content: center;
+  width: 15rem;
+  overflow: hidden;
+  background: #17141a;
+  color: #f5f5f5;
+  text-decoration: none;
+  border-radius: 14px;
+  border: 1px solid #222;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.blog-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  overflow: hidden;
+}
+
+.latest-blog-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  overflow: hidden;
+}
+
+.blog-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #b5b5b5;
+  line-height: 1.4;
+}
+
+.latest-blog-card p {
+  margin: 0;
+  font-size: 16px;
+  color: #b5b5b5;
+  line-height: 1.4;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  border-color: #3a3a3a;
+  background-color: #3a3a3a;
+  color: #8031ff;
+}
+
+.latest-blog-card:hover {
+  transform: translateY(-6px);
+  border-color: #3a3a3a;
+  background-color: #3a3a3a;
+  color: #8031ff;
+}
+
+/* =========================
+   Blog Post Page
+========================= */
+
+.blog-post {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #ffffff;
+}
+
+.blog-post a {
+  color: 
+    #8031ff;
+  text-decoration: underline;
+}
+
+.blog-post a:hover {
+  color: #8b8b8b;   /* darker blue on hover */
+}
+
+/* =========================
+   Header Row
+========================= */
+
+.blog-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  margin-top: 12px;
+  gap: 12px;
+}
+
+/* left side */
+.blog-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.blog-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.blog-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-author {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.blog-subtext {
+  font-size: 12px;
+  color: #888;
+}
+
+/* right side */
+.blog-actions {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* 3-dot menu */
+.blog-menu {
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: #fff;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.blog-menu:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.blog-menu:active {
+  transform: scale(0.96);
+}
+
+/* dropdown */
+.blog-dropdown {
+  position: absolute;
+  right: 0;
+  top: 36px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  min-width: 140px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding: 6px;
+  z-index: 100;
+}
+
+.blog-dropdown button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.blog-dropdown button:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+/* =========================
+   Title
+========================= */
+
+.blog-title {
+  font-size: 2.5rem;
+  margin: 10px 0 24px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+/* =========================
+   Content Styling
+========================= */
+
+.blog-post h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.blog-post h2 {
+  margin-top: 30px;
+}
+
+.blog-post p {
+  margin-bottom: 16px;
+}
+
+.blog-post code {
+  border-radius: 4px;
+}
+
+/* =========================
+   Link Reset
+========================= */
+
+.blog-card-container a {
+  text-decoration: none;
+  background-color: #252525;
+}
+
+.latest-blog-card-container a {
+  text-decoration: none;
+  background-color: #252525;
+}
+
+/* =========================================================
+   📱 MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 1024px) {
+  .blog-container-c {
+    padding: 2rem;
+  }
+
+  .blog-title {
+    font-size: 2rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .blog-card-row {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    padding: 1rem;
+    width: 80%;
+  }
+
+  .blog-post {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .blog-title {
+    font-size: 1.8rem;
+  }
+
+  .blog-header {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .back {
+    left: 1rem;
+    font-size: 1.1rem;
+  }
+
+  .blog-card-row {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 12px;
+    width: 90%;
+  }
+
+  .blog-card {
+    padding: 1.2rem;
+    height: auto;
+  }
+
+  .blog-card h3 {
+    font-size: 16px;
+  }
+
+  .blog-card p {
+    font-size: 13px;
+  }
+
+  .blog-title {
+    font-size: 1.5rem;
+  }
+
+  .blog-avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .blog-menu {
+    font-size: 1.7rem;
+  }
+
+  .blog-dropdown {
+    right: -10px;
+  }
+}
+
+.blog-post,
+.blog-container-c {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Paragraphs + headings */
+.blog-post p,
+.blog-post h1,
+.blog-post h2,
+.blog-post h3,
+.blog-post li {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* LINKS (very important for mobile) */
+.blog-post a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* CODE BLOCKS (MOST COMMON BREAK ISSUE) */
+.blog-post pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+}
+
+.blog-post code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* IMAGES */
+.blog-post img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
