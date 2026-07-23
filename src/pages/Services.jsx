@@ -16,15 +16,15 @@ function Services() {
     <main className='main'>
       <div className="mccontainer">
         <div className="content-container">
-        <h1 className="maintitle"> Our Services </h1>
+        <h1 className="maintitle"> Lorem Ipsum </h1>
 
             <div className="card-container">
             <div className="card-content">
         <h2 className="content-title-container">
-                Consulting
+                Lorem
         </h2>
-                <div className="content-name">Custom Development and Consulting</div>
-                <div className="content-desc">At Rooted Intelligence, we want to empower the Windsor-Essex community by transforming data into actionable insights. Provide the details of your project and we will give you a quote that fits your budget.</div>
+                <div className="content-name">Lorem Ipsum</div>
+                <div className="content-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam vel neque nec tellus finibus sagittis. Cras vitae velit vitae ante sollicitudin vulputate. Ut sed mauris tellus. Ut vestibulum luctus orci id aliquam.</div>
               <Link to="/booking" className="booking bookingbtn">
               Book Now
               </Link>

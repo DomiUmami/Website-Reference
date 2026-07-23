@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 function Accessibility() {
  useEffect(() => {
-    document.title = "Accessibility Statement | Rooted Intelligence";
+    document.title = "Accessibility Statement";
   }, []);
 
   return (

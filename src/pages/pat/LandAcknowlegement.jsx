@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 function LandAcknowledgement() {
  useEffect(() => {
-    document.title = "Land Acknowledgment | Rooted Intelligence";
+    document.title = "Land Acknowledgment";
   }, []);
 
   return (

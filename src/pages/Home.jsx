@@ -8,7 +8,7 @@ import LatestPostCard from "../components/LatestPostCard";
 
 function Home() {
  useEffect(() => {
-    document.title = "Home | Rooted Intelligence";
+    document.title = "Home";
   }, []);
 
   return (

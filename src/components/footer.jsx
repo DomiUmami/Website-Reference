@@ -15,24 +15,24 @@ function Footer() {
 
 
     <div className="right">
-  <a className="linktext" href="https://linkedin.com/in/dnturner"
+  <a className="linktext" href="https://linkedin.com"
       target="_blank"
       rel="noopener noreferrer"
       >
     LinkedIn
   </a>
-  <a className="linktext" href="https://github.com/RootedIntelligence"
+  <a className="linktext" href="https://github.com"
       target="_blank"
       rel="noopener noreferrer"
       >
     Github
   </a>
 
-  <a className="footerlink" href="mailto:info@rootedintelligence.ca"
+  <a className="footerlink" href="mailto:"
       target="_blank"
       rel="noopener noreferrer"
       >
-    info@rootedintelligence.ca
+    email@email.com
   </a>
     <Link to="/privacy-policy" className="footertext" >Privacy Policy</Link>
     <Link to="/accessibility-statement" className="footertext" >Accessibility Statement</Link>
@@ -41,7 +41,7 @@ function Footer() {
   </div>
 
   
-  <div className="footer-bottom">© {new Date().getFullYear()} by RootedIntelligence. Powered by{" "}<a href="https://www.duminimum.com" className="footerlink">DUMinimum</a></div>
+  <div className="footer-bottom">© {new Date().getFullYear()} by CompanyName. Powered by{" "}<a href="https://www.duminimum.com" className="footerlink">DUMinimum</a></div>
         </footer>
   );
 }

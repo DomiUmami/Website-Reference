@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 function AboutUs() {
  useEffect(() => {
-    document.title = "About Us | Rooted Intelligence";
+    document.title = "About Us";
   }, []);
 
 
@@ -21,7 +21,7 @@ function AboutUs() {
         Our Story
         </h1>
         <h2 className="about-text">
-          Rooted Intelligence was founded on the belief that data should serve our communities. Too often, information sits locked away in systems that confuse more than they clarify, leaving people to make decisions without the tools they deserve. We started Rooted Intelligence to change that. By blending deep technical experience with a grounded understanding of local needs, we help organizations turn their data into something more. Our work is about more than technology; it’s about giving local organizations the tools to imagine a better future together.
+          CompanyName was founded on the belief that data should serve our communities. Too often, information sits locked away in systems that confuse more than they clarify, leaving people to make decisions without the tools they deserve. We started CompanyName to change that. By blending deep technical experience with a grounded understanding of local needs, we help organizations turn their data into something more. Our work is about more than technology; it’s about giving local organizations the tools to imagine a better future together.
         </h2>
         <h1 className="vision-title">
         Our Vision

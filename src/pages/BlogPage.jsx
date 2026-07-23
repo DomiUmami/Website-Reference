@@ -36,7 +36,7 @@ function parseFrontmatter(raw) {
 
 export default function BlogPage() {
    useEffect(() => {
-    document.title = "Blogs | Rooted Intelligence";
+    document.title = "Blogs";
   }, []);
 
   const postModules = import.meta.glob("../posts/*.md", {

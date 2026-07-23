@@ -36,7 +36,7 @@ function parseFrontmatter(raw) {
 
 export default function Archive() {
    useEffect(() => {
-    document.title = "Archive | Rooted Intelligence";
+    document.title = "Archive";
   }, []);
 
   const archivedModules = import.meta.glob("../archived/*.md", {

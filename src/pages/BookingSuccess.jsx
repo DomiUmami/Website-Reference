@@ -10,7 +10,7 @@ function BookingSuccess() {
   const [count, setCount] = useState(10); // ⏱ starting countdown (10 sec)
 
   useEffect(() => {
-    document.title = "Success | Rooted Intelligence";
+    document.title = "Success";
   }, []);
 
   useEffect(() => {

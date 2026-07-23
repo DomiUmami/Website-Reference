@@ -27,14 +27,9 @@ useEffect(() => {
   const headerName = routeTitles[location.pathname] || "Home" /*This will change when more pages are set up*/;
 
 
-const goHome = () => {
-    // External link (different domain)
-    window.location.href = "https://duminimum.vercel.app/";
-  };
-
   return (
        <header className="header">
-          <Link to="/" className="compname" >Rooted Intelligence</Link>
+          <Link to="/" className="compname" >CompanyName</Link>
 
         <button 
           className={`mobilemenu ${mobileOpen ? "open" : ""}`}

@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 function Privacy() {
  useEffect(() => {
-    document.title = "Privacy Policy | Rooted Intelligence";
+    document.title = "Privacy Policy";
   }, []);
 
   return (
@@ -17,7 +17,7 @@ function Privacy() {
       
       <div className="pat-container-c">
       <p className="pat-text-b">This statement was last updated on December 2, 2025.</p>
-      <p className="pat-text-b">Rooted Intelligence (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website.</p>
+      <p className="pat-text-b">CompanyName (“we,” “our,” or “us”) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website.</p>
       </div>
       
 <div className="pat-container-b">
@@ -60,14 +60,14 @@ function Privacy() {
         <li>Withdraw consent for communications</li>
         <li>Request details about how your data is used</li>
       </ul>
-      <p className="pat-text-w">Contact us at info@rootedintelligence.ca to exercise these rights.</p>
+      <p className="pat-text-w">Contact us at email@email.com to exercise these rights.</p>
 
       <h2 className="pat-header">7. Third-Party Links</h2>
       <p className="pat-text-w">Our website may contain links to external sites. We are not responsible for the privacy practices or content of those sites.</p>
       <h2 className="pat-header">8. Changes to This Policy</h2>
       <p className="pat-text-w">We may update this Privacy Policy from time to time. The “Last updated” date reflects the most recent changes.</p>
       <h2 className="pat-header">9. Contact Us</h2>
-      <p className="pat-text-w">If you have any questions about this Privacy Policy, contact us at: info@rootedintelligence.ca</p>
+      <p className="pat-text-w">If you have any questions about this Privacy Policy, contact us at: email@email.com</p>
       </div>
 </div>
     </main>

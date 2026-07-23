@@ -72,7 +72,7 @@ export default async function handler(req, res) {
 
   try {
     await resend.emails.send({
-      from: "Rooted Intelligence <onboarding@resend.dev>",
+      from: "Please delete <onboarding@resend.dev>",
       to: process.env.CLIENT_EMAIL,
       reply_to: `${firstName} ${lastName} <${email}>`,
       subject: "Custom Development and Consulting",
