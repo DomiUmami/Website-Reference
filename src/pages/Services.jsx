@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 ;
 function Services() {
    useEffect(() => {
-      document.title = "Services | Rooted Intelligence";
+      document.title = "Services";
     }, []);
 
   return (

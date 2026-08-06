@@ -16,7 +16,7 @@ function Accessibility() {
       <h1 className="pat-title"> Accessibility Statement </h1>
       <div className="pat-container-c">
       <p className="pat-text-b">This statement was last updated on November 13, 2025.</p>
-      <p className="pat-text-b">We at Rooted Intelligence are working to make our site https://rootedintelligence.ca accessible to people with disabilities.</p>
+      <p className="pat-text-b">We at CompanyName are working to make our site #webite accessible to people with disabilities.</p>
       </div>
       
 <div className="pat-container-b">
@@ -36,7 +36,7 @@ function Accessibility() {
         <li>Ensured all videos, audio, and files on the site are accessible</li>
       </ul>
       <h2 className="pat-header">Requests, issues, and suggestions</h2>
-      <p className="pat-text-w">If you find an accessibility issue on the site, or if you require further assistance, please contact us at info@rootedintelligence.ca</p>
+      <p className="pat-text-w">If you find an accessibility issue on the site, or if you require further assistance, please contact us at email@email.com</p>
       </div>
  </div>
     </main>

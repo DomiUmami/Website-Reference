@@ -6,7 +6,7 @@ import { useEffect } from "react";
 
 function Terms() {
   useEffect(() => {
-    document.title = "Terms and Conditions | Rooted Intelligence";
+    document.title = "Terms and Conditions";
   }, []);
 
   return (
@@ -25,7 +25,7 @@ function Terms() {
         <div className="pat-container-b">
 
           <p className="pat-text-w">
-            Welcome to the Rooted Intelligence website (“Site”). By accessing or
+            Welcome to the CompanyName website (“Site”). By accessing or
             using this Site, you agree to the following Terms & Conditions.
           </p>
 
@@ -38,7 +38,7 @@ function Terms() {
           <h2 className="pat-header">2. Intellectual Property</h2>
           <p className="pat-text-w">
             All content on this Site, including text, images, graphics, logos,
-            and materials, is owned by Rooted Intelligence or used with permission.
+            and materials, is owned by CompanyName or used with permission.
             You may not reproduce, distribute, or modify any content without
             our written consent.
           </p>
@@ -63,7 +63,7 @@ function Terms() {
 
           <h2 className="pat-header">6. Limitation of Liability</h2>
           <p className="pat-text-w">
-            To the fullest extent permitted by law, Rooted Intelligence is not
+            To the fullest extent permitted by law, CompanyName is not
             liable for any direct, indirect, incidental, or consequential damages
             arising from your use of the Site.
           </p>
@@ -82,7 +82,7 @@ function Terms() {
           <h2 className="pat-header">9. Contact Us</h2>
           <p className="pat-text-w">
             If you have questions about these Terms & Conditions, contact us at
-            info@rootedintelligence.ca
+            email@email.com
           </p>
 
         </div>
